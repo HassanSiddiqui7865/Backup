@@ -1,0 +1,33 @@
+D:\TCP\ECW Test Sender\Test Sender\Test Sender\bin\Debug\net8.0-windows\Test Sender.exe
+D:\TCP\ECW Test Sender\Test Sender\Test Sender\bin\Debug\net8.0-windows\Test Sender.deps.json
+D:\TCP\ECW Test Sender\Test Sender\Test Sender\bin\Debug\net8.0-windows\Test Sender.runtimeconfig.json
+D:\TCP\ECW Test Sender\Test Sender\Test Sender\bin\Debug\net8.0-windows\Test Sender.dll
+D:\TCP\ECW Test Sender\Test Sender\Test Sender\bin\Debug\net8.0-windows\Test Sender.pdb
+D:\TCP\ECW Test Sender\Test Sender\Test Sender\obj\Debug\net8.0-windows\Test_Sender.Form1.resources
+D:\TCP\ECW Test Sender\Test Sender\Test Sender\obj\Debug\net8.0-windows\Test Sender.csproj.GenerateResource.cache
+D:\TCP\ECW Test Sender\Test Sender\Test Sender\obj\Debug\net8.0-windows\Test Sender.GeneratedMSBuildEditorConfig.editorconfig
+D:\TCP\ECW Test Sender\Test Sender\Test Sender\obj\Debug\net8.0-windows\Test Sender.AssemblyInfoInputs.cache
+D:\TCP\ECW Test Sender\Test Sender\Test Sender\obj\Debug\net8.0-windows\Test Sender.AssemblyInfo.cs
+D:\TCP\ECW Test Sender\Test Sender\Test Sender\obj\Debug\net8.0-windows\Test Sender.csproj.CoreCompileInputs.cache
+D:\TCP\ECW Test Sender\Test Sender\Test Sender\obj\Debug\net8.0-windows\Test Sender.sourcelink.json
+D:\TCP\ECW Test Sender\Test Sender\Test Sender\obj\Debug\net8.0-windows\Test Sender.dll
+D:\TCP\ECW Test Sender\Test Sender\Test Sender\obj\Debug\net8.0-windows\refint\Test Sender.dll
+D:\TCP\ECW Test Sender\Test Sender\Test Sender\obj\Debug\net8.0-windows\Test Sender.pdb
+D:\TCP\ECW Test Sender\Test Sender\Test Sender\obj\Debug\net8.0-windows\Test Sender.genruntimeconfig.cache
+D:\TCP\ECW Test Sender\Test Sender\Test Sender\obj\Debug\net8.0-windows\ref\Test Sender.dll
+D:\ECW ACK\ECW Test Sender\Test Sender\Test Sender\bin\Debug\net8.0-windows\Test Sender.exe
+D:\ECW ACK\ECW Test Sender\Test Sender\Test Sender\bin\Debug\net8.0-windows\Test Sender.deps.json
+D:\ECW ACK\ECW Test Sender\Test Sender\Test Sender\bin\Debug\net8.0-windows\Test Sender.runtimeconfig.json
+D:\ECW ACK\ECW Test Sender\Test Sender\Test Sender\bin\Debug\net8.0-windows\Test Sender.dll
+D:\ECW ACK\ECW Test Sender\Test Sender\Test Sender\bin\Debug\net8.0-windows\Test Sender.pdb
+D:\ECW ACK\ECW Test Sender\Test Sender\Test Sender\obj\Debug\net8.0-windows\Test_Sender.Form1.resources
+D:\ECW ACK\ECW Test Sender\Test Sender\Test Sender\obj\Debug\net8.0-windows\Test Sender.csproj.GenerateResource.cache
+D:\ECW ACK\ECW Test Sender\Test Sender\Test Sender\obj\Debug\net8.0-windows\Test Sender.GeneratedMSBuildEditorConfig.editorconfig
+D:\ECW ACK\ECW Test Sender\Test Sender\Test Sender\obj\Debug\net8.0-windows\Test Sender.AssemblyInfoInputs.cache
+D:\ECW ACK\ECW Test Sender\Test Sender\Test Sender\obj\Debug\net8.0-windows\Test Sender.AssemblyInfo.cs
+D:\ECW ACK\ECW Test Sender\Test Sender\Test Sender\obj\Debug\net8.0-windows\Test Sender.csproj.CoreCompileInputs.cache
+D:\ECW ACK\ECW Test Sender\Test Sender\Test Sender\obj\Debug\net8.0-windows\Test Sender.dll
+D:\ECW ACK\ECW Test Sender\Test Sender\Test Sender\obj\Debug\net8.0-windows\refint\Test Sender.dll
+D:\ECW ACK\ECW Test Sender\Test Sender\Test Sender\obj\Debug\net8.0-windows\Test Sender.pdb
+D:\ECW ACK\ECW Test Sender\Test Sender\Test Sender\obj\Debug\net8.0-windows\Test Sender.genruntimeconfig.cache
+D:\ECW ACK\ECW Test Sender\Test Sender\Test Sender\obj\Debug\net8.0-windows\ref\Test Sender.dll

@@ -1,0 +1,18 @@
+{
+    "alg": "RS384",
+    "d": "CmAJiBO5VcCvoS_uvzwduOBsoGvgnXQcRWwVtHTx7ivI3qdGOaMHqStwECq8xuql1n-DVBd-pUqt97q9LvK0L0SgEAY1wWvLY6H_6Py0UasVjumYG50Wq4uEnOxn86xER5nJlqL2Ri2PyvyLApsESR1iAP_7bl80sYUsq3yVR5QNWlbuFnEiEeS-Efz-yYc4gGkpT3wjbWwWMPO7VmqEa_G9pHjUWDKuf4Lx-R8oPuvXO_mIr9zBP13iCLYNdpqnJdyl1X7FIb_pd6u_EYpKMKDemdFlGQtC1u6MzlCeSbyQGDbBXWKslxii35U2FqBPNufAhoh5rHbeZOOiIu5u8Q",
+    "dp": "tTJ3spuk4Hh-wZyyoHTgdkFRF8XNp7kcQto7PcMFeAJQgRUlMfjF-5NqrTrUjUHCCCX08YyWfU35ik5bmlMEog_2nXEjrVEohdvwr32GIQk96yJzB2QSgqnLyQBvBpJyT8jRKoj98r2IUO4TC52aEslJmrRM8mAAmXocV2c7Cw0",
+    "dq": "AyEQ3n4ZGcQKE9fjmAasH6Z6eU_bzWbY3wg69VExri4FQp1UUw8r8RYKYA0sSc5176usKrCJ3EKpvCfDRytXSNPFy5qd_h3M7uistwx_LPDpcvZImz3A4FxvlyjRl3c5wLeYvK6g3tlCiWslGMm_aurcB9bG2pkoJqpoJ3Rezvk",
+    "e": "AQAB",
+    "ext": true,
+    "key_ops": [
+      "sign"
+    ],
+    "kty": "RSA",
+    "n": "v-NiXqjLQm5F_wd4_Hx5lnXwrES1JFsCPfCMe7r2OB0eHyXiOolucNqOzLpQ0S4J1fqRsISM7zn-zSeMPbBlSQ_htDwXhnOUBlA7Kuv5YWET1Lx9Ei8NTX8N3ebZiQdB13m11cbGigxaDoumNdMORyMn3ukqZbHV7wNNBlb3TmFiqYTUkVzCCKVvzBFYILRRiT4fFIAQKtpDWp50PnP2W-9ryOVycH_ZnNXCZPHtWpMShd9xagzK_ucqyVKlc6W4ZYtWHwqKdWIcM7GYhXVSP8gwWgstOuwAdf9mlB2zj9TLshVZWCyeGD9JEwSidyOKmrXzUSafnCvSZA-WO8rMVQ",
+    "p": "8bF8FwwR10B2ro3hBnlP5WpoU8bRlButYnEQpaNoemEnocjgP65ChGGh_49MjlvVeP_1c6F8CCFsbxrb3qrc2fZdSHAsl7Af4dhMzCx75QHSyVxqslhzSbkJk1g0w-VZNSLDX82w_9NKUU3mV7bgWWKo81_1B9C0noNMwEfKXb0",
+    "q": "yz8sy7ne-3f32e8cpf-H0fnxOzNHnTcgMP44t7q8GUu4Gwsl5wIHrUiuEqkPuagmFz4eibF8xwvsavDjDyBWTmm0O_tUrHmK9oNUat5QCCQgcZjhr-q3uEcHQU8YrsOrwGfio71pqsjJn4HHqG2oYgFBYeK-ouOFJ_mcggkzVnk",
+    "qi": "W0qbMTx4H_PJQWE_yPMFxDBSyRy8Fy1mm-0-CHWuwKII4trtkebWxIPTRuUnuHyDQEOhrvsezxq8HGz5PLOQlHEyokXu39wqKWFTiRv0LaIpwqjFKrIQxpuGsf2am4gsMEE4Fay1jwjYWU4-sqJf3RLA60JbcxGcW2GkEQAH4sU",
+    "kid": "N3TKC6MTyv5LmnmKD/E2HqMyny+8CL/DEZ56fSwrqA4=",
+    "use": "sig"
+  }

@@ -1,0 +1,16 @@
+D:\ECW ACK\ECW Result Publish\bin\Debug\net8.0-windows\ECW Result Publish.exe
+D:\ECW ACK\ECW Result Publish\bin\Debug\net8.0-windows\ECW Result Publish.deps.json
+D:\ECW ACK\ECW Result Publish\bin\Debug\net8.0-windows\ECW Result Publish.runtimeconfig.json
+D:\ECW ACK\ECW Result Publish\bin\Debug\net8.0-windows\ECW Result Publish.dll
+D:\ECW ACK\ECW Result Publish\bin\Debug\net8.0-windows\ECW Result Publish.pdb
+D:\ECW ACK\ECW Result Publish\obj\Debug\net8.0-windows\ECW_Result_Publish.Form1.resources
+D:\ECW ACK\ECW Result Publish\obj\Debug\net8.0-windows\ECW Result Publish.csproj.GenerateResource.cache
+D:\ECW ACK\ECW Result Publish\obj\Debug\net8.0-windows\ECW Result Publish.GeneratedMSBuildEditorConfig.editorconfig
+D:\ECW ACK\ECW Result Publish\obj\Debug\net8.0-windows\ECW Result Publish.AssemblyInfoInputs.cache
+D:\ECW ACK\ECW Result Publish\obj\Debug\net8.0-windows\ECW Result Publish.AssemblyInfo.cs
+D:\ECW ACK\ECW Result Publish\obj\Debug\net8.0-windows\ECW Result Publish.csproj.CoreCompileInputs.cache
+D:\ECW ACK\ECW Result Publish\obj\Debug\net8.0-windows\ECW Result Publish.dll
+D:\ECW ACK\ECW Result Publish\obj\Debug\net8.0-windows\refint\ECW Result Publish.dll
+D:\ECW ACK\ECW Result Publish\obj\Debug\net8.0-windows\ECW Result Publish.pdb
+D:\ECW ACK\ECW Result Publish\obj\Debug\net8.0-windows\ECW Result Publish.genruntimeconfig.cache
+D:\ECW ACK\ECW Result Publish\obj\Debug\net8.0-windows\ref\ECW Result Publish.dll

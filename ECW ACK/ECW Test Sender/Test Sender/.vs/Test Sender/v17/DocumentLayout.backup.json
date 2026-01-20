@@ -1,0 +1,76 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ECW ACK\\ECW Test Sender\\Test Sender\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{045B2798-795E-43F2-8936-F653AA26B781}|Test Sender\\Test Sender.csproj|d:\\ecw ack\\ecw test sender\\test sender\\test sender\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{045B2798-795E-43F2-8936-F653AA26B781}|Test Sender\\Test Sender.csproj|solutionrelative:test sender\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{045B2798-795E-43F2-8936-F653AA26B781}|Test Sender\\Test Sender.csproj|d:\\ecw ack\\ecw test sender\\test sender\\test sender\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{045B2798-795E-43F2-8936-F653AA26B781}|Test Sender\\Test Sender.csproj|solutionrelative:test sender\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{045B2798-795E-43F2-8936-F653AA26B781}|Test Sender\\Test Sender.csproj|D:\\ECW ACK\\ECW Test Sender\\Test Sender\\test sender\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{045B2798-795E-43F2-8936-F653AA26B781}|Test Sender\\Test Sender.csproj|solutionrelative:test sender\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\ECW ACK\\ECW Test Sender\\Test Sender\\Test Sender\\Form1.cs",
+              "RelativeDocumentMoniker": "Test Sender\\Form1.cs",
+              "ToolTip": "D:\\ECW ACK\\ECW Test Sender\\Test Sender\\Test Sender\\Form1.cs",
+              "RelativeToolTip": "Test Sender\\Form1.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAwwC4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T20:28:08.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\ECW ACK\\ECW Test Sender\\Test Sender\\Test Sender\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Test Sender\\Form1.Designer.cs",
+              "ToolTip": "D:\\ECW ACK\\ECW Test Sender\\Test Sender\\Test Sender\\Form1.Designer.cs",
+              "RelativeToolTip": "Test Sender\\Form1.Designer.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAqwEsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T20:25:31.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\ECW ACK\\ECW Test Sender\\Test Sender\\Test Sender\\Form1.cs",
+              "RelativeDocumentMoniker": "Test Sender\\Form1.cs",
+              "ToolTip": "D:\\TCP\\ECW Test Sender\\Test Sender\\Test Sender\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\TCP\\ECW Test Sender\\Test Sender\\Test Sender\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T20:25:09.718Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

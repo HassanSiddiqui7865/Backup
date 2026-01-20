@@ -1,0 +1,33 @@
+D:\TCP\ECW Simulated Ack\Simulated Ack\Simulated Ack\bin\Debug\net8.0-windows\Simulated Ack.exe
+D:\TCP\ECW Simulated Ack\Simulated Ack\Simulated Ack\bin\Debug\net8.0-windows\Simulated Ack.deps.json
+D:\TCP\ECW Simulated Ack\Simulated Ack\Simulated Ack\bin\Debug\net8.0-windows\Simulated Ack.runtimeconfig.json
+D:\TCP\ECW Simulated Ack\Simulated Ack\Simulated Ack\bin\Debug\net8.0-windows\Simulated Ack.dll
+D:\TCP\ECW Simulated Ack\Simulated Ack\Simulated Ack\bin\Debug\net8.0-windows\Simulated Ack.pdb
+D:\TCP\ECW Simulated Ack\Simulated Ack\Simulated Ack\obj\Debug\net8.0-windows\Simulated_Ack.Form1.resources
+D:\TCP\ECW Simulated Ack\Simulated Ack\Simulated Ack\obj\Debug\net8.0-windows\Simulated Ack.csproj.GenerateResource.cache
+D:\TCP\ECW Simulated Ack\Simulated Ack\Simulated Ack\obj\Debug\net8.0-windows\Simulated Ack.GeneratedMSBuildEditorConfig.editorconfig
+D:\TCP\ECW Simulated Ack\Simulated Ack\Simulated Ack\obj\Debug\net8.0-windows\Simulated Ack.AssemblyInfoInputs.cache
+D:\TCP\ECW Simulated Ack\Simulated Ack\Simulated Ack\obj\Debug\net8.0-windows\Simulated Ack.AssemblyInfo.cs
+D:\TCP\ECW Simulated Ack\Simulated Ack\Simulated Ack\obj\Debug\net8.0-windows\Simulated Ack.csproj.CoreCompileInputs.cache
+D:\TCP\ECW Simulated Ack\Simulated Ack\Simulated Ack\obj\Debug\net8.0-windows\Simulated Ack.sourcelink.json
+D:\TCP\ECW Simulated Ack\Simulated Ack\Simulated Ack\obj\Debug\net8.0-windows\Simulated Ack.dll
+D:\TCP\ECW Simulated Ack\Simulated Ack\Simulated Ack\obj\Debug\net8.0-windows\refint\Simulated Ack.dll
+D:\TCP\ECW Simulated Ack\Simulated Ack\Simulated Ack\obj\Debug\net8.0-windows\Simulated Ack.pdb
+D:\TCP\ECW Simulated Ack\Simulated Ack\Simulated Ack\obj\Debug\net8.0-windows\Simulated Ack.genruntimeconfig.cache
+D:\TCP\ECW Simulated Ack\Simulated Ack\Simulated Ack\obj\Debug\net8.0-windows\ref\Simulated Ack.dll
+D:\ECW ACK\ECW Simulated Ack\Simulated Ack\Simulated Ack\bin\Debug\net8.0-windows\Simulated Ack.exe
+D:\ECW ACK\ECW Simulated Ack\Simulated Ack\Simulated Ack\bin\Debug\net8.0-windows\Simulated Ack.deps.json
+D:\ECW ACK\ECW Simulated Ack\Simulated Ack\Simulated Ack\bin\Debug\net8.0-windows\Simulated Ack.runtimeconfig.json
+D:\ECW ACK\ECW Simulated Ack\Simulated Ack\Simulated Ack\bin\Debug\net8.0-windows\Simulated Ack.dll
+D:\ECW ACK\ECW Simulated Ack\Simulated Ack\Simulated Ack\bin\Debug\net8.0-windows\Simulated Ack.pdb
+D:\ECW ACK\ECW Simulated Ack\Simulated Ack\Simulated Ack\obj\Debug\net8.0-windows\Simulated_Ack.Form1.resources
+D:\ECW ACK\ECW Simulated Ack\Simulated Ack\Simulated Ack\obj\Debug\net8.0-windows\Simulated Ack.csproj.GenerateResource.cache
+D:\ECW ACK\ECW Simulated Ack\Simulated Ack\Simulated Ack\obj\Debug\net8.0-windows\Simulated Ack.GeneratedMSBuildEditorConfig.editorconfig
+D:\ECW ACK\ECW Simulated Ack\Simulated Ack\Simulated Ack\obj\Debug\net8.0-windows\Simulated Ack.AssemblyInfoInputs.cache
+D:\ECW ACK\ECW Simulated Ack\Simulated Ack\Simulated Ack\obj\Debug\net8.0-windows\Simulated Ack.AssemblyInfo.cs
+D:\ECW ACK\ECW Simulated Ack\Simulated Ack\Simulated Ack\obj\Debug\net8.0-windows\Simulated Ack.csproj.CoreCompileInputs.cache
+D:\ECW ACK\ECW Simulated Ack\Simulated Ack\Simulated Ack\obj\Debug\net8.0-windows\Simulated Ack.dll
+D:\ECW ACK\ECW Simulated Ack\Simulated Ack\Simulated Ack\obj\Debug\net8.0-windows\refint\Simulated Ack.dll
+D:\ECW ACK\ECW Simulated Ack\Simulated Ack\Simulated Ack\obj\Debug\net8.0-windows\Simulated Ack.pdb
+D:\ECW ACK\ECW Simulated Ack\Simulated Ack\Simulated Ack\obj\Debug\net8.0-windows\Simulated Ack.genruntimeconfig.cache
+D:\ECW ACK\ECW Simulated Ack\Simulated Ack\Simulated Ack\obj\Debug\net8.0-windows\ref\Simulated Ack.dll

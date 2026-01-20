@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ECW Result Publish/1.0.0": {
+        "runtime": {
+          "ECW Result Publish.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ECW Result Publish/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+D:\ECW ACK\ECW Order Recieve\bin\Debug\net8.0-windows\ECW Order Recieve.exe
+D:\ECW ACK\ECW Order Recieve\bin\Debug\net8.0-windows\ECW Order Recieve.deps.json
+D:\ECW ACK\ECW Order Recieve\bin\Debug\net8.0-windows\ECW Order Recieve.runtimeconfig.json
+D:\ECW ACK\ECW Order Recieve\bin\Debug\net8.0-windows\ECW Order Recieve.dll
+D:\ECW ACK\ECW Order Recieve\bin\Debug\net8.0-windows\ECW Order Recieve.pdb
+D:\ECW ACK\ECW Order Recieve\obj\Debug\net8.0-windows\ECW Order Recieve.GeneratedMSBuildEditorConfig.editorconfig
+D:\ECW ACK\ECW Order Recieve\obj\Debug\net8.0-windows\ECW Order Recieve.AssemblyInfoInputs.cache
+D:\ECW ACK\ECW Order Recieve\obj\Debug\net8.0-windows\ECW Order Recieve.AssemblyInfo.cs
+D:\ECW ACK\ECW Order Recieve\obj\Debug\net8.0-windows\ECW Order Recieve.csproj.CoreCompileInputs.cache
+D:\ECW ACK\ECW Order Recieve\obj\Debug\net8.0-windows\ECW Order Recieve.dll
+D:\ECW ACK\ECW Order Recieve\obj\Debug\net8.0-windows\refint\ECW Order Recieve.dll
+D:\ECW ACK\ECW Order Recieve\obj\Debug\net8.0-windows\ECW Order Recieve.pdb
+D:\ECW ACK\ECW Order Recieve\obj\Debug\net8.0-windows\ECW Order Recieve.genruntimeconfig.cache
+D:\ECW ACK\ECW Order Recieve\obj\Debug\net8.0-windows\ref\ECW Order Recieve.dll
